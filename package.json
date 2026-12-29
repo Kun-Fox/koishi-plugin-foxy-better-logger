@@ -1,6 +1,6 @@
 {
   "name": "koishi-plugin-foxy-logger",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "main": "lib/index.js",
   "description": "Koishi 轻量日志查看器，支持历史检索、降噪和按需展开",
   "author": "Kun-Fox",

@@ -35,3 +35,8 @@ test('分卷、过滤、分页、日志轮换及只读边界',async t=>{
   await assert.rejects(api.detail(a.rows[0]))
   assert.equal((await api.query({stamp:a.stamp})).rows.length,4)
 })
+
+test('控制台可以重写 Vue 和 Koishi 的导入路径',async()=>{
+  const js=await fs.readFile(path.join(__dirname,'../dist/index.js'),'utf8')
+  assert.equal(js.match(/^import .* from '[^']+';$/gm)?.length,2)
+})
