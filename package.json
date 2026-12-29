@@ -1,0 +1,37 @@
+{
+  "name": "koishi-plugin-foxy-logger",
+  "version": "0.1.0",
+  "main": "lib/index.js",
+  "description": "Koishi 轻量日志查看器，支持历史检索、降噪和按需展开",
+  "author": "Kun-Fox",
+  "license": "MIT",
+  "keywords": [
+    "koishi",
+    "koishi-plugin",
+    "foxy",
+    "logger"
+  ],
+  "files": [
+    "lib",
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.cjs"
+  },
+  "peerDependencies": {
+    "koishi": "^4.18.0",
+    "@koishijs/plugin-console": "^5.0.0"
+  },
+  "koishi": {
+    "service": {
+      "required": [
+        "console"
+      ]
+    },
+    "description": {
+      "zh": "在控制台侧栏按需查看本地日志，支持历史检索和降噪。"
+    }
+  }
+}
