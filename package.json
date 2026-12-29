@@ -1,8 +1,8 @@
 {
-  "name": "koishi-plugin-foxy-logger",
-  "version": "0.1.1",
+  "name": "koishi-plugin-foxy-better-logger",
+  "version": "0.2.0",
   "main": "lib/index.js",
-  "description": "Koishi 轻量日志查看器，支持历史检索、降噪和按需展开",
+  "description": "Koishi 侧栏日志，实时跟随、历史搜索、多选复制和日志等级切换",
   "author": "Kun-Fox",
   "license": "MIT",
   "keywords": [
@@ -31,7 +31,15 @@
       ]
     },
     "description": {
-      "zh": "在控制台侧栏按需查看本地日志，支持历史检索和降噪。"
+      "zh": "Koishi 侧栏日志，实时跟随、历史搜索、多选复制和日志等级切换"
     }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kun-Fox/koishi-plugin-foxy-better-logger.git"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org",
+    "access": "public"
   }
 }
